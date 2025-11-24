@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApiIntialiceInstanceBd", "WebApiIntialiceInstanceBd\WebApiIntialiceInstanceBd.csproj", "{583B51B7-FBF8-4A67-ABF0-060979714D05}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{583B51B7-FBF8-4A67-ABF0-060979714D05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{583B51B7-FBF8-4A67-ABF0-060979714D05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{583B51B7-FBF8-4A67-ABF0-060979714D05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{583B51B7-FBF8-4A67-ABF0-060979714D05}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5F5863DE-4331-47E6-9D80-11890C311233}
+	EndGlobalSection
+EndGlobal
